@@ -1,0 +1,19 @@
+.current-status {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.astronomy-status {
+    margin-bottom: -2rem;
+    text-align: center;
+}
+
+.weather-status {
+    text-align: center;
+}
+
+img.card-img-top {
+    align-self: center;
+}
